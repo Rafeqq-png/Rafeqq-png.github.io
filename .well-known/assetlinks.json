@@ -1,0 +1,14 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.rafiq.alquran",
+            "sha256_cert_fingerprints": [
+                "BC:73:2A:F8:B9:CF:36:1A:5F:98:C6:6F:9C:D9:23:09:EE:D8:27:1E:5D:CB:B0:99:5F:85:E8:BA:ED:98:AF:05"
+            ]
+        }
+    }
+]
